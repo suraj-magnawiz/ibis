@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --bg-black: #000000;
+  --bg-alt: #0a0a0a;
+  --bg-charcoal: #111111;
+  --bg-card: #161616;
+  --bg-card-hover: #1e1e1e;
+
+  --yellow: #fde047;
+  --yellow-light: #fef08a;
+  --yellow-deep: #facc15;
+  --yellow-border: rgba(253, 224, 71, 0.25);
+  --yellow-border-hover: rgba(253, 224, 71, 0.58);
+  --yellow-glow: rgba(253, 224, 71, 0.14);
+
+  --text-white: #ffffff;
+  --text-body: #e5e7eb;
+  --text-muted: #b8bec8;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+@theme inline {
+  --color-bg-black: var(--bg-black);
+  --color-bg-alt: var(--bg-alt);
+  --color-bg-charcoal: var(--bg-charcoal);
+  --color-bg-card: var(--bg-card);
+  --color-bg-card-hover: var(--bg-card-hover);
+  --color-yellow-brand: var(--yellow);
+  --color-yellow-light: var(--yellow-light);
+  --color-yellow-deep: var(--yellow-deep);
+  --color-text-body: var(--text-body);
+  --color-text-muted: var(--text-muted);
+  --font-sans: var(--font-open-sans), Arial, sans-serif;
+  --font-heading: var(--font-montserrat), var(--font-open-sans), Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-black);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-open-sans), Arial, sans-serif;
+    color: var(--text-body);
+    background-color: var(--bg-black);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--yellow);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.25;
+  }
+
+  a {
+    color: var(--yellow);
+    transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  }
+
+  a:hover {
+    color: var(--yellow-light);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 2px;
+  }
+}
+
+.ibis-map-dark {
+  filter: invert(90%) hue-rotate(180deg) brightness(92%) contrast(92%);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

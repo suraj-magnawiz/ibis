@@ -314,10 +314,10 @@ export default function HomePage() {
         <div className="w-[90%] lg:w-[80%] max-w-[1080px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-9 items-center relative z-[5]">
           <div className="flex justify-center">
             <Image
-              src="/images/brand/best-of-2020-sm.jpg"
-              alt="Best of 2020 Award"
-              width={500}
-              height={653}
+              src="/images/brand/Restored-Hoschton-2020-award-plaque.jpg"
+              alt="Best of 2020 Hoschton Award Plaque"
+              width={1098}
+              height={1433}
               className="w-full max-w-[320px] lg:max-w-full h-auto rounded-[6px] border border-[var(--yellow-border)] shadow-[0_10px_30px_rgba(0,0,0,0.65)]"
             />
           </div>

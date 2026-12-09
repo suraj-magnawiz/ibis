@@ -17,16 +17,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/home-2",
-        destination: "/",
-        permanent: true,
-      },
-      {
-        source: "/home-2/",
-        destination: "/",
-        permanent: true,
-      },
-      {
         source: "/products",
         destination: "/equipments",
         permanent: true,

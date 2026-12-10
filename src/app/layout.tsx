@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Montserrat, Open_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { ContactFooterBand } from "@/components/layout/ContactFooterBand";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -9,20 +9,40 @@ import { StickyCallButton } from "@/components/layout/StickyCallButton";
 import { SITE_INFO } from "@/data/site";
 import "./globals.css";
 
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  style: ["normal", "italic"],
+const openSans = localFont({
+  src: [
+    {
+      path: "./fonts/open-sans-latin-normal.woff2",
+      weight: "300 800",
+      style: "normal",
+    },
+    {
+      path: "./fonts/open-sans-latin-italic.woff2",
+      weight: "300 800",
+      style: "italic",
+    },
+  ],
   variable: "--font-open-sans",
   display: "swap",
+  fallback: ["Arial", "sans-serif"],
 });
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  style: ["normal", "italic"],
+const montserrat = localFont({
+  src: [
+    {
+      path: "./fonts/montserrat-latin-normal.woff2",
+      weight: "100 900",
+      style: "normal",
+    },
+    {
+      path: "./fonts/montserrat-latin-italic.woff2",
+      weight: "100 900",
+      style: "italic",
+    },
+  ],
   variable: "--font-montserrat",
   display: "swap",
+  fallback: ["Arial", "sans-serif"],
 });
 
 export const metadata: Metadata = {
